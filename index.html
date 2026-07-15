@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Special+Gothic+Expanded+One&family=Urbanist:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>Beauty Bloom</title>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <img src="./assets/img/logo.jpg" alt="Beauty Bloom">
+            <h1>Beauty Bloom</h1>
+            <a href="admin.html" class="admin-btn"><i class="fa-solid fa-gear"></i> Admin Panel</a>
+        </nav>
+    </header> 
+    <main>
+        <section class="filter-section">
+            <input type="text" id="search" placeholder="Search Products...">
+            <select id="category">
+                <option value="all">All Categories</option>
+                <option value="hair">Hair Care</option>
+                <option value="skin">Skincare</option>
+                <option value="makeup">Makeup</option>
+                <option value="perfume">Perfumes</option>
+            </select>
+            <select id="sort">
+                <option value="default">Sort by price</option>
+                <option value="low-high">Low to High</option>
+                <option value="high-low">High to Low</option>
+            </select>
+        </section>
+        <section class="slider-section">
+            <button id="prevBtn" class="slider-btn"><i class="fas fa-chevron-left"></i></button>
+            <div class="slider-container">
+                <div class="slider-track">
+                </div>
+            </div>
+            <button id="nextBtn" class="slider-btn"><i class="fas fa-chevron-right"></i></button>
+        </section>
+    </main>
+<script src="./assets/js/script.js"></script>
+</body>
+</html>

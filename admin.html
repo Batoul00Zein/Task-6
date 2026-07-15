@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Special+Gothic+Expanded+One&family=Urbanist:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/admin.css">
+    <title>Admin Panel</title>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h1>Admin Panel</h1>
+            <a href="index.html" class="admin-btn">Back to Store</a>
+        </nav>
+    </header>
+    <main class="admin-main">
+        <section class="form-section">
+            <h2>Add New Product</h2>
+            <form id="productForm">
+                <input type="text" id="name" placeholder="Product Name" required>
+                <input type="number" id="price" placeholder="price" min="1" required>
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option value="hair">Hair Care</option>
+                    <option value="skin">Skin Care</option>
+                    <option value="makeup">Makeup</option>
+                    <option value="perfume">Perfume</option>
+                </select>
+                <input type="url" id="image" placeholder="Image URL" required>
+                <button type="submit" id="submitBtn">Add Product</button>
+            </form>
+        </section>
+        <section class="table-section">
+            <h2>Products</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Image</th>
+                        <th>Name</th>
+                        <th>Category</th>
+                        <th>Price</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="productsTable">
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <script src="./assets/js/admin.js"></script>
+</body>
+</html>

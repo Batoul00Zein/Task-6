@@ -1,0 +1,88 @@
+.admin-main{
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    .form-section,
+    .table-section{
+        background: #fff;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        margin-bottom: 30px;
+        h2{ 
+            margin-bottom: 20px;
+            color: #654355;
+        }
+        #productForm{
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            button{
+                background: #f4a7c0;
+                color: white;
+                border: none;
+                padding: 12px;
+                border-radius: 10px;
+                cursor: pointer;
+                font-size: 18px;
+                font-weight: 600;
+                transition: 0.3s;
+            }
+            button:hover{
+                background: #e78cab;;
+            }
+        }
+        input,select{
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            font-size: 16px;
+            outline: none;
+        }
+        input:focus,
+        select:focus{
+            border-color: #f4a7c0;
+        }
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            thead{
+                background: #f8d6e4;
+            }
+            th,td{
+                padding: 15px;
+                text-align: center;
+                border-bottom: 1px solid #ddd;
+            }
+            td img{
+                width: 60px;
+                height: 60px;
+                object-fit: cover;
+                border-radius: 8px;
+            }
+            .edit-btn,
+            .delete-btn{
+                border: none;
+                padding: 8px 15px;
+                border-radius: 8px;
+                cursor: pointer;
+                color: white;
+                margin: 3px;
+            }
+            .edit-btn{
+                background: #5cb85c;
+            }
+            .delete-btn{
+                background: #d9534f;
+            }
+            .edit-btn:hover{
+                background: #4cae4c;
+            }
+            .delete-btn:hover{
+                background: #c9302c;
+            }
+        }
+    }
+
+}
